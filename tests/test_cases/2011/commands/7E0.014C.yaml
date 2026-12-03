@@ -1,0 +1,8 @@
+command_id: 7E0.014C
+test_cases:
+- expected_values:
+    TAC_PCT: 24.70588
+  response: 7E803414C3F
+- expected_values:
+    TAC_PCT: 98.82353
+  response: 7E803414CFC

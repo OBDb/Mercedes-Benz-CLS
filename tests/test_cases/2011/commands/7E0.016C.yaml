@@ -1,0 +1,32 @@
+command_id: 7E0.016C
+test_cases:
+- expected_values:
+    CTAC_A_SUP: 1
+    CTAC_B_SUP: 0
+    RTP_A_SUP: 1
+    RTP_B_SUP: 0
+    TAC_A_CMD: 24.70588
+    TAC_B_CMD: 0
+    TP_A_REL: 24.31373
+    TP_B_REL: 0
+  response: 7E807416C033F3E0000
+- expected_values:
+    CTAC_A_SUP: 1
+    CTAC_B_SUP: 0
+    RTP_A_SUP: 1
+    RTP_B_SUP: 0
+    TAC_A_CMD: 24.70588
+    TAC_B_CMD: 0
+    TP_A_REL: 24.70588
+    TP_B_REL: 0
+  response: 7E807416C033F3F0000
+- expected_values:
+    CTAC_A_SUP: 1
+    CTAC_B_SUP: 0
+    RTP_A_SUP: 1
+    RTP_B_SUP: 0
+    TAC_A_CMD: 95.29412
+    TAC_B_CMD: 0
+    TP_A_REL: 89.80392
+    TP_B_REL: 0
+  response: 7E807416C03F3E50000

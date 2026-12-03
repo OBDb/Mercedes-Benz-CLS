@@ -1,0 +1,29 @@
+command_id: 7E0.0131
+test_cases:
+- expected_values:
+    CLR_DIST: 1428
+  response: '7E80441310594'
+- expected_values:
+    CLR_DIST: 4176
+  response: '7E80441311050'
+- expected_values:
+    CLR_DIST: 4177
+  response: '7E80441311051'
+- expected_values:
+    CLR_DIST: 4178
+  response: '7E80441311052'
+- expected_values:
+    CLR_DIST: 4179
+  response: '7E80441311053'
+- expected_values:
+    CLR_DIST: 4180
+  response: '7E80441311054'
+- expected_values:
+    CLR_DIST: 4181
+  response: '7E80441311055'
+- expected_values:
+    CLR_DIST: 4182
+  response: '7E80441311056'
+- expected_values:
+    CLR_DIST: 4183
+  response: '7E80441311057'
